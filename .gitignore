@@ -12,6 +12,7 @@
 .env
 .env.*
 !.env.example
+localkey.md
 
 # Local SQL backup dumps
 *.sql
